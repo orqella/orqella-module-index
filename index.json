@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T23:25:17Z",
+  "updated_at": "2026-11-30T04:46:31Z",
   "modules": [
     {
       "id": "agent-harness",
@@ -92,49 +92,6 @@
                 "commit": "076fb1251edafffb911aa090b431d97543271f16"
               },
               "tree_sha256": "dcffb053eeeb08fa4330424527e755fb357ff7ec067e7fdf4a9e7c5e6d2e4660"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ecosystem",
-      "name": "Ecosystem",
-      "description": "Every machine and the apps you can open on it.",
-      "category": "Dashboard",
-      "tags": [
-        "machines",
-        "launcher",
-        "apps"
-      ],
-      "publisher": {
-        "name": "Orqella",
-        "url": "https://orqella.io"
-      },
-      "official": true,
-      "homepage": "https://github.com/orqella/ecosystem-module",
-      "license": "MIT",
-      "node_scope": "aggregate",
-      "permissions": [
-        "nodes.read",
-        "modules.read",
-        "storage"
-      ],
-      "versions": [
-        {
-          "version": "0.3.0",
-          "api_version": "1",
-          "released_at": "2026-11-29",
-          "notes_url": "https://github.com/orqella/ecosystem-module/releases/tag/v0.3.0",
-          "distributions": [
-            {
-              "source": {
-                "type": "git",
-                "url": "https://github.com/orqella/ecosystem-module",
-                "ref": "v0.3.0",
-                "commit": "123758816a1d96411811265acd3dcf9d0b15b768"
-              },
-              "tree_sha256": "eb72bf14b5eca895d05fd5401ac916701c32436aee0f978f31f32661c2305af0"
             }
           ]
         }
