@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T04:46:31Z",
+  "updated_at": "2026-12-06T22:37:37Z",
   "modules": [
     {
       "id": "agent-harness",
@@ -27,6 +27,23 @@
         "fs.pick"
       ],
       "versions": [
+        {
+          "version": "0.2.0",
+          "api_version": "1",
+          "released_at": "2026-12-06",
+          "notes_url": "https://github.com/orqella/orqella-agent-harness/releases/tag/v0.2.0",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-agent-harness",
+                "ref": "v0.2.0",
+                "commit": "b4844a88a1c3bb02bfc2963b9ad6308c6f774812"
+              },
+              "tree_sha256": "123ee363a837bcf77d2f58fe5b49b8b85c02aac05028777f1b3261ae0ee3c2c4"
+            }
+          ]
+        },
         {
           "version": "0.1.4",
           "api_version": "1",
@@ -262,6 +279,43 @@
       ],
       "versions": [
         {
+          "version": "0.2.1",
+          "api_version": "1",
+          "released_at": "2026-12-06",
+          "notes_url": "https://github.com/orqella/orqella-home-assistant/releases/tag/v0.2.1",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-home-assistant",
+                "ref": "v0.2.1",
+                "commit": "647b9af6d55e85e2097ca4afb190606a11be0ae9"
+              },
+              "tree_sha256": "4c76c36edbc0631cbe074151e81ef30f5bfbd36c577e78f795e237579188e547",
+              "platforms": [
+                "linux-aarch64",
+                "linux-x86_64",
+                "macos-aarch64",
+                "macos-x86_64",
+                "windows-aarch64",
+                "windows-x86_64"
+              ],
+              "backend": {
+                "kind": "sidecar",
+                "compiled": false,
+                "platforms": [
+                  "linux-aarch64",
+                  "linux-x86_64",
+                  "macos-aarch64",
+                  "macos-x86_64",
+                  "windows-aarch64",
+                  "windows-x86_64"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "version": "0.2.0",
           "api_version": "1",
           "released_at": "2026-11-27",
@@ -362,6 +416,43 @@
       ],
       "versions": [
         {
+          "version": "0.3.7",
+          "api_version": "1",
+          "released_at": "2026-12-06",
+          "notes_url": "https://github.com/orqella/orqella-system/releases/tag/v0.3.7",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-system",
+                "ref": "v0.3.7",
+                "commit": "21900315cdc45558b3c9862abe24e32b7bb01b55"
+              },
+              "tree_sha256": "8d38ae80ec3764670857885d01268316eb978192a39483ab7492b73f8d7f694a",
+              "platforms": [
+                "linux-aarch64",
+                "linux-x86_64",
+                "macos-aarch64",
+                "macos-x86_64",
+                "windows-aarch64",
+                "windows-x86_64"
+              ],
+              "backend": {
+                "kind": "sidecar",
+                "compiled": false,
+                "platforms": [
+                  "linux-aarch64",
+                  "linux-x86_64",
+                  "macos-aarch64",
+                  "macos-x86_64",
+                  "windows-aarch64",
+                  "windows-x86_64"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "version": "0.3.6",
           "api_version": "1",
           "released_at": "2026-11-17",
@@ -422,6 +513,43 @@
         "storage"
       ],
       "versions": [
+        {
+          "version": "0.3.5",
+          "api_version": "1",
+          "released_at": "2026-12-06",
+          "notes_url": "https://github.com/orqella/orqella-terminal/releases/tag/v0.3.5",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-terminal",
+                "ref": "v0.3.5",
+                "commit": "c2071426984cf070d52f2504f6d4772ab37be4b7"
+              },
+              "tree_sha256": "409fd91636de509aa3623e2b4827347de7327f9c248384f1544ee4d9da4af086",
+              "platforms": [
+                "linux-aarch64",
+                "linux-x86_64",
+                "macos-aarch64",
+                "macos-x86_64",
+                "windows-aarch64",
+                "windows-x86_64"
+              ],
+              "backend": {
+                "kind": "sidecar",
+                "compiled": false,
+                "platforms": [
+                  "linux-aarch64",
+                  "linux-x86_64",
+                  "macos-aarch64",
+                  "macos-x86_64",
+                  "windows-aarch64",
+                  "windows-x86_64"
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.3.4",
           "api_version": "1",
@@ -484,6 +612,23 @@
       ],
       "versions": [
         {
+          "version": "0.1.12",
+          "api_version": "1",
+          "released_at": "2026-12-06",
+          "notes_url": "https://github.com/orqella/orqella-vm-lab/releases/tag/v0.1.12",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-vm-lab",
+                "ref": "v0.1.12",
+                "commit": "150547afd0519284fe92445e76bfc55d1531d8ca"
+              },
+              "tree_sha256": "85766655cb72361448e1944365a1d9eb98891b0acd69e3390993f7ef22eb5516"
+            }
+          ]
+        },
+        {
           "version": "0.1.11",
           "api_version": "1",
           "released_at": "2026-11-20",
@@ -525,6 +670,23 @@
         "media.record"
       ],
       "versions": [
+        {
+          "version": "0.1.7",
+          "api_version": "1",
+          "released_at": "2026-12-06",
+          "notes_url": "https://github.com/orqella/orqella-voice-assistant/releases/tag/v0.1.7",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-voice-assistant",
+                "ref": "v0.1.7",
+                "commit": "7d7201988457c3805e45e9989bb493ee3bdd2c56"
+              },
+              "tree_sha256": "819d0fe51593c86ae530e9658b6b0453a45d721007c67329cdc3c7ac663c4757"
+            }
+          ]
+        },
         {
           "version": "0.1.6",
           "api_version": "1",
