@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T22:37:37Z",
+  "updated_at": "2026-12-07T00:52:54Z",
   "modules": [
     {
       "id": "agent-harness",
@@ -744,6 +744,43 @@
         "backend"
       ],
       "versions": [
+        {
+          "version": "0.2.5",
+          "api_version": "1",
+          "released_at": "2026-12-07",
+          "notes_url": "https://github.com/orqella/orqella-workspace-picker/releases/tag/v0.2.5",
+          "distributions": [
+            {
+              "platforms": [
+                "linux-x86_64",
+                "linux-aarch64",
+                "macos-x86_64",
+                "macos-aarch64",
+                "windows-x86_64",
+                "windows-aarch64"
+              ],
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-workspace-picker",
+                "ref": "v0.2.5",
+                "commit": "baaa2f676077cec702097490375e914ac249a183"
+              },
+              "tree_sha256": "3f57eca928c1800fb85a2a5e028df2778113cf1d82ccb7ca9fbc82656e5c771c",
+              "backend": {
+                "kind": "sidecar",
+                "compiled": false,
+                "platforms": [
+                  "linux-x86_64",
+                  "linux-aarch64",
+                  "macos-x86_64",
+                  "macos-aarch64",
+                  "windows-x86_64",
+                  "windows-aarch64"
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.2.4",
           "api_version": "1",
