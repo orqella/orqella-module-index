@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T00:52:54Z",
+  "updated_at": "2026-12-09T05:31:55Z",
   "modules": [
     {
       "id": "agent-harness",
@@ -109,6 +109,69 @@
                 "commit": "076fb1251edafffb911aa090b431d97543271f16"
               },
               "tree_sha256": "dcffb053eeeb08fa4330424527e755fb357ff7ec067e7fdf4a9e7c5e6d2e4660"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feed",
+      "name": "Feed",
+      "description": "A local-first feed reader and personal recommender for free public sources.",
+      "category": "Reading",
+      "tags": [
+        "rss",
+        "news",
+        "reader",
+        "recommendations"
+      ],
+      "publisher": {
+        "name": "Orqella",
+        "url": "https://orqella.io"
+      },
+      "official": true,
+      "homepage": "https://github.com/orqella/feed",
+      "license": "MIT",
+      "node_scope": "hub",
+      "permissions": [
+        "backend",
+        "storage",
+        "downloads",
+        "mcp"
+      ],
+      "versions": [
+        {
+          "version": "0.21.1",
+          "api_version": "1",
+          "released_at": "2026-12-09",
+          "notes_url": "https://github.com/orqella/feed/releases/tag/v0.21.1",
+          "distributions": [
+            {
+              "platforms": [
+                "linux-x86_64",
+                "linux-aarch64",
+                "macos-x86_64",
+                "macos-aarch64",
+                "windows-x86_64"
+              ],
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/feed",
+                "ref": "v0.21.1",
+                "commit": "df309598d2c8f898fb3ff19393d4aa5dc318b517"
+              },
+              "tree_sha256": "cbb8ba1b8b231de9988ec484511e8aef6012439eee268abb472b371637b5ab0c",
+              "backend": {
+                "kind": "sidecar",
+                "compiled": true,
+                "platforms": [
+                  "linux-x86_64",
+                  "linux-aarch64",
+                  "macos-x86_64",
+                  "macos-aarch64",
+                  "windows-x86_64"
+                ]
+              }
             }
           ]
         }
