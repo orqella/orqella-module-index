@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T02:15:01Z",
+  "updated_at": "2026-12-10T02:37:35Z",
   "modules": [
     {
       "id": "agent-harness",
@@ -137,9 +137,45 @@
         "backend",
         "storage",
         "downloads",
-        "mcp"
+        "mcp",
+        "agent"
       ],
       "versions": [
+        {
+          "version": "0.23.0",
+          "api_version": "1",
+          "released_at": "2026-12-10",
+          "notes_url": "https://github.com/orqella/feed/releases/tag/v0.23.0",
+          "distributions": [
+            {
+              "platforms": [
+                "linux-x86_64",
+                "linux-aarch64",
+                "macos-x86_64",
+                "macos-aarch64",
+                "windows-x86_64"
+              ],
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/feed",
+                "ref": "v0.23.0",
+                "commit": "ba8d58a027074e7d74e634dd0f59277fe259ccb3"
+              },
+              "tree_sha256": "ecb56fa60fe3ae3e9e5e2836c5ad2b26860df9c80f19e373c902045a4a39f853",
+              "backend": {
+                "kind": "sidecar",
+                "compiled": true,
+                "platforms": [
+                  "linux-x86_64",
+                  "linux-aarch64",
+                  "macos-x86_64",
+                  "macos-aarch64",
+                  "windows-x86_64"
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.21.1",
           "api_version": "1",
