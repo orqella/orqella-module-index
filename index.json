@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T02:37:35Z",
+  "updated_at": "2026-12-10T06:01:28Z",
   "modules": [
     {
       "id": "agent-harness",
@@ -141,6 +141,41 @@
         "agent"
       ],
       "versions": [
+        {
+          "version": "0.26.1",
+          "api_version": "1",
+          "released_at": "2026-12-10",
+          "notes_url": "https://github.com/orqella/feed/releases/tag/v0.26.1",
+          "distributions": [
+            {
+              "platforms": [
+                "linux-x86_64",
+                "linux-aarch64",
+                "macos-x86_64",
+                "macos-aarch64",
+                "windows-x86_64"
+              ],
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/feed",
+                "ref": "v0.26.1",
+                "commit": "e692bc135108675085cfb7e6a58fa52cde749c14"
+              },
+              "tree_sha256": "586d1a23662480bc86fb66b76fbf4aaf57d630879b561a5a8b9d2792db2e8413",
+              "backend": {
+                "kind": "sidecar",
+                "compiled": true,
+                "platforms": [
+                  "linux-x86_64",
+                  "linux-aarch64",
+                  "macos-x86_64",
+                  "macos-aarch64",
+                  "windows-x86_64"
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.23.0",
           "api_version": "1",
