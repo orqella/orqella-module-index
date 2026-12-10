@@ -159,7 +159,7 @@
                 "type": "git",
                 "url": "https://github.com/orqella/feed",
                 "ref": "v0.26.3",
-                "commit": "4168da1fbbf28b1d47a6f9c3f20f8f1c7b0f6e4a"
+                "commit": "4168da102631565af46c4f2e6a4fa01267731270"
               },
               "tree_sha256": "52b6a1011ddac31c47edfc25d9b4dd58aa9359780f03e94985dab9e909216386",
               "backend": {
