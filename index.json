@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T01:02:08Z",
+  "updated_at": "2026-12-13T03:01:26Z",
   "modules": [
     {
       "id": "agent-harness",
@@ -142,6 +142,43 @@
         "storage"
       ],
       "versions": [
+        {
+          "version": "0.1.1",
+          "api_version": "1",
+          "released_at": "2026-12-13",
+          "notes_url": "https://github.com/orqella/comfyui/commit/79be0061029deeb0fa28b8903f05b8b7639f7610",
+          "distributions": [
+            {
+              "platforms": [
+                "linux-x86_64",
+                "linux-aarch64",
+                "macos-x86_64",
+                "macos-aarch64",
+                "windows-x86_64",
+                "windows-aarch64"
+              ],
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/comfyui",
+                "ref": "v0.1.1",
+                "commit": "79be0061029deeb0fa28b8903f05b8b7639f7610"
+              },
+              "tree_sha256": "a4b7f6ce4be0f5d06e632fcb090aada38cdc897c59453934db001c13e6bb7eb6",
+              "backend": {
+                "kind": "sidecar",
+                "compiled": false,
+                "platforms": [
+                  "linux-x86_64",
+                  "linux-aarch64",
+                  "macos-x86_64",
+                  "macos-aarch64",
+                  "windows-x86_64",
+                  "windows-aarch64"
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "api_version": "1",
