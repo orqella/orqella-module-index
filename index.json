@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T06:14:49Z",
+  "updated_at": "2026-12-13T01:02:08Z",
   "modules": [
     {
       "id": "agent-harness",
@@ -109,6 +109,73 @@
                 "commit": "076fb1251edafffb911aa090b431d97543271f16"
               },
               "tree_sha256": "dcffb053eeeb08fa4330424527e755fb357ff7ec067e7fdf4a9e7c5e6d2e4660"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "description": "Open ComfyUI, with the touch-first CueForge interface on phones.",
+      "category": "Creative tools",
+      "tags": [
+        "comfyui",
+        "image",
+        "video",
+        "generation",
+        "mobile"
+      ],
+      "publisher": {
+        "name": "Orqella",
+        "url": "https://orqella.io"
+      },
+      "official": true,
+      "homepage": "https://github.com/orqella/comfyui",
+      "license": "MIT",
+      "node_scope": "node",
+      "permissions": [
+        "app.open",
+        "backend",
+        "node.proxy:comfyui",
+        "node.proxy.manage:comfyui",
+        "storage"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api_version": "1",
+          "released_at": "2026-12-13",
+          "notes_url": "https://github.com/orqella/comfyui/commit/b82299876d942f8789f03ef6b02c793133de87bf",
+          "distributions": [
+            {
+              "platforms": [
+                "linux-x86_64",
+                "linux-aarch64",
+                "macos-x86_64",
+                "macos-aarch64",
+                "windows-x86_64",
+                "windows-aarch64"
+              ],
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/comfyui",
+                "ref": "v0.1.0",
+                "commit": "b82299876d942f8789f03ef6b02c793133de87bf"
+              },
+              "tree_sha256": "7bf1f199a977993c69a29ba89a523d0a60aa54ea881a3a747ff3ce7812f800aa",
+              "backend": {
+                "kind": "sidecar",
+                "compiled": false,
+                "platforms": [
+                  "linux-x86_64",
+                  "linux-aarch64",
+                  "macos-x86_64",
+                  "macos-aarch64",
+                  "windows-x86_64",
+                  "windows-aarch64"
+                ]
+              }
             }
           ]
         }
