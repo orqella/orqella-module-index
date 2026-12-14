@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T03:08:16Z",
+  "updated_at": "2026-12-14T03:55:38Z",
   "modules": [
     {
       "id": "agent-harness",
       "name": "Agent Harness",
-      "description": "A configurable workspace for coding-agent harnesses such as OpenCode, Claude Code, Codex, and Gemini.",
+      "description": "A configurable workspace for coding-agent harnesses such as OpenCode, Claude Code, Codex, Gemini, and GitHub Copilot.",
       "category": "Developer tools",
       "tags": [
         "agents",
@@ -27,6 +27,23 @@
         "fs.pick"
       ],
       "versions": [
+        {
+          "version": "0.3.0",
+          "api_version": "1",
+          "released_at": "2026-12-14",
+          "notes_url": "https://github.com/orqella/orqella-agent-harness/releases/tag/v0.3.0",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-agent-harness",
+                "ref": "v0.3.0",
+                "commit": "bc64a1652889b746869929adf0fc45746c42d444"
+              },
+              "tree_sha256": "0bcb7cfc776d216511796d53b7b7092aaac6830f182e24dd14061742f5db0875"
+            }
+          ]
+        },
         {
           "version": "0.2.0",
           "api_version": "1",
