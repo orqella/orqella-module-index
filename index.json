@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T22:13:00Z",
+  "updated_at": "2026-12-17T21:31:00Z",
   "modules": [
     {
       "id": "agent-harness",
@@ -27,6 +27,23 @@
         "fs.pick"
       ],
       "versions": [
+        {
+          "version": "0.4.0",
+          "api_version": "1",
+          "released_at": "2026-12-17",
+          "notes_url": "https://github.com/orqella/orqella-agent-harness/releases/tag/v0.4.0",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-agent-harness",
+                "ref": "v0.4.0",
+                "commit": "dbacbc2da4719f2dbf32e47665c2b09a9577f4d9"
+              },
+              "tree_sha256": "f9bafe014d040bd381aba74fc61d7ad3bed86e4cf312fe790812e893c2748ead"
+            }
+          ]
+        },
         {
           "version": "0.3.0",
           "api_version": "1",
@@ -1365,6 +1382,23 @@
         "agent"
       ],
       "versions": [
+        {
+          "version": "0.2.0",
+          "api_version": "1",
+          "released_at": "2026-12-17",
+          "notes_url": "https://github.com/orqella/orqella-vm-lab/releases/tag/v0.2.0",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-vm-lab",
+                "ref": "v0.2.0",
+                "commit": "51d0567c84865ef533048aa035e21ada578d49d1"
+              },
+              "tree_sha256": "daa4a3ee464580800ffe3b2566c73bbee314caf2638a3b78dad8e9d00de55044"
+            }
+          ]
+        },
         {
           "version": "0.1.12",
           "api_version": "1",
