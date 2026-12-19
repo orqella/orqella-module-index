@@ -1862,7 +1862,7 @@
               "tree_sha256": "f2afc95de93c7d0baf56b8074b1c7dcbfab4c8ae9950691158a4884bd3d7a85c",
               "backend": {
                 "kind": "sidecar",
-                "compiled": false,
+                "compiled": true,
                 "platforms": [
                   "linux-x86_64",
                   "linux-aarch64",
