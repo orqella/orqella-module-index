@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T03:23:16Z",
+  "updated_at": "2026-12-20T05:57:14Z",
   "modules": [
     {
       "id": "agent-harness",
@@ -927,6 +927,43 @@
       ],
       "versions": [
         {
+          "version": "0.2.9",
+          "api_version": "1",
+          "released_at": "2026-12-20",
+          "notes_url": "https://github.com/orqella/files/releases/tag/v0.2.9",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/files",
+                "ref": "v0.2.9",
+                "commit": "1b16b1f03b3996a5781bbeaaae0b2ef5379bc991"
+              },
+              "tree_sha256": "88f36bbec25e44bd7cf4acf02f181896887f65622fa5148e71e8afbf5c3acea6",
+              "platforms": [
+                "linux-aarch64",
+                "linux-x86_64",
+                "macos-aarch64",
+                "macos-x86_64",
+                "windows-aarch64",
+                "windows-x86_64"
+              ],
+              "backend": {
+                "kind": "sidecar",
+                "compiled": false,
+                "platforms": [
+                  "linux-aarch64",
+                  "linux-x86_64",
+                  "macos-aarch64",
+                  "macos-x86_64",
+                  "windows-aarch64",
+                  "windows-x86_64"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "version": "0.2.8",
           "api_version": "1",
           "released_at": "2026-12-20",
@@ -1559,6 +1596,43 @@
         "storage"
       ],
       "versions": [
+        {
+          "version": "0.3.8",
+          "api_version": "1",
+          "released_at": "2026-12-20",
+          "notes_url": "https://github.com/orqella/orqella-terminal/releases/tag/v0.3.8",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-terminal",
+                "ref": "v0.3.8",
+                "commit": "58125c5fbf178369f2a12185950a3f479da67161"
+              },
+              "tree_sha256": "c1f9c876ecf9f717b1dd763247d10330bb1cee78a0b22404eeaa506600b7587e",
+              "platforms": [
+                "linux-aarch64",
+                "linux-x86_64",
+                "macos-aarch64",
+                "macos-x86_64",
+                "windows-aarch64",
+                "windows-x86_64"
+              ],
+              "backend": {
+                "kind": "sidecar",
+                "compiled": false,
+                "platforms": [
+                  "linux-aarch64",
+                  "linux-x86_64",
+                  "macos-aarch64",
+                  "macos-x86_64",
+                  "windows-aarch64",
+                  "windows-x86_64"
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.3.7",
           "api_version": "1",
