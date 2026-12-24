@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T13:54:36Z",
+  "updated_at": "2026-12-24T04:22:33Z",
   "modules": [
     {
       "id": "agent-harness",
@@ -27,6 +27,23 @@
         "fs.pick"
       ],
       "versions": [
+        {
+          "version": "0.4.2",
+          "api_version": "1",
+          "released_at": "2026-12-24",
+          "notes_url": "https://github.com/orqella/orqella-agent-harness/releases/tag/v0.4.2",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-agent-harness",
+                "ref": "v0.4.2",
+                "commit": "2168a936d3158af22232e686cd7d288d48ec6771"
+              },
+              "tree_sha256": "7e3bb26f3ebbc3d116868e1168855f17944dd9ee7f0320c037bd34299fffea66"
+            }
+          ]
+        },
         {
           "version": "0.4.1",
           "api_version": "1",
@@ -168,7 +185,7 @@
     {
       "id": "comfyui",
       "name": "ComfyUI",
-      "description": "Open ComfyUI, with the touch-first CueForge interface on phones.",
+      "description": "Requires a running ComfyUI server reachable from this computer. Phones can use the touch-first CueForge interface.",
       "category": "Creative tools",
       "tags": [
         "comfyui",
@@ -193,6 +210,43 @@
         "storage"
       ],
       "versions": [
+        {
+          "version": "0.1.5",
+          "api_version": "1",
+          "released_at": "2026-12-24",
+          "notes_url": "https://github.com/orqella/comfyui/releases/tag/v0.1.5",
+          "distributions": [
+            {
+              "platforms": [
+                "linux-x86_64",
+                "linux-aarch64",
+                "macos-x86_64",
+                "macos-aarch64",
+                "windows-x86_64",
+                "windows-aarch64"
+              ],
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/comfyui",
+                "ref": "v0.1.5",
+                "commit": "302590ade597cf341a471d5b6b8a264765100492"
+              },
+              "tree_sha256": "53af1d0cfe3db0a9c611a98994a627d687e7130b9b43f4c3a06f8c01e01b4a11",
+              "backend": {
+                "kind": "sidecar",
+                "compiled": false,
+                "platforms": [
+                  "linux-x86_64",
+                  "linux-aarch64",
+                  "macos-x86_64",
+                  "macos-aarch64",
+                  "windows-x86_64",
+                  "windows-aarch64"
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.1.4",
           "api_version": "1",
@@ -407,6 +461,41 @@
         "agent"
       ],
       "versions": [
+        {
+          "version": "0.31.5",
+          "api_version": "1",
+          "released_at": "2026-12-24",
+          "notes_url": "https://github.com/orqella/feed/releases/tag/v0.31.5",
+          "distributions": [
+            {
+              "platforms": [
+                "linux-x86_64",
+                "linux-aarch64",
+                "macos-x86_64",
+                "macos-aarch64",
+                "windows-x86_64"
+              ],
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/feed",
+                "ref": "v0.31.5",
+                "commit": "c0a78ae367aff7a2a770ea34fa667b3431fe5c82"
+              },
+              "tree_sha256": "693a7e34471eae85300c8ea131971d7943958dc3bd8a02b0d14d8670899f6f9e",
+              "backend": {
+                "kind": "sidecar",
+                "compiled": true,
+                "platforms": [
+                  "linux-x86_64",
+                  "linux-aarch64",
+                  "macos-x86_64",
+                  "macos-aarch64",
+                  "windows-x86_64"
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.31.4",
           "api_version": "1",
@@ -927,6 +1016,43 @@
       ],
       "versions": [
         {
+          "version": "0.2.10",
+          "api_version": "1",
+          "released_at": "2026-12-24",
+          "notes_url": "https://github.com/orqella/files/releases/tag/v0.2.10",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/files",
+                "ref": "v0.2.10",
+                "commit": "faf32fdad13f15dc3d21fc0983dd154090bebf54"
+              },
+              "tree_sha256": "77033d90c91f4ef1e11d1ae125f59ae0774855bd55ebf08d6ec3745e585282a5",
+              "platforms": [
+                "linux-aarch64",
+                "linux-x86_64",
+                "macos-aarch64",
+                "macos-x86_64",
+                "windows-aarch64",
+                "windows-x86_64"
+              ],
+              "backend": {
+                "kind": "sidecar",
+                "compiled": false,
+                "platforms": [
+                  "linux-aarch64",
+                  "linux-x86_64",
+                  "macos-aarch64",
+                  "macos-x86_64",
+                  "windows-aarch64",
+                  "windows-x86_64"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "version": "0.2.9",
           "api_version": "1",
           "released_at": "2026-12-20",
@@ -1212,6 +1338,43 @@
       ],
       "versions": [
         {
+          "version": "0.2.3",
+          "api_version": "1",
+          "released_at": "2026-12-24",
+          "notes_url": "https://github.com/orqella/orqella-home-assistant/releases/tag/v0.2.3",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-home-assistant",
+                "ref": "v0.2.3",
+                "commit": "f4f2de148512d7797b3f8734fc4138791d7dbd00"
+              },
+              "tree_sha256": "765625da97a9f399e4e3b499c495d34f5d10d6fea89e4c6b1a825d7331b6e34f",
+              "platforms": [
+                "linux-aarch64",
+                "linux-x86_64",
+                "macos-aarch64",
+                "macos-x86_64",
+                "windows-aarch64",
+                "windows-x86_64"
+              ],
+              "backend": {
+                "kind": "sidecar",
+                "compiled": false,
+                "platforms": [
+                  "linux-aarch64",
+                  "linux-x86_64",
+                  "macos-aarch64",
+                  "macos-x86_64",
+                  "windows-aarch64",
+                  "windows-x86_64"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "version": "0.2.2",
           "api_version": "1",
           "released_at": "2026-12-19",
@@ -1387,6 +1550,43 @@
         "instances.export:disk.summary.v1"
       ],
       "versions": [
+        {
+          "version": "0.3.11",
+          "api_version": "1",
+          "released_at": "2026-12-24",
+          "notes_url": "https://github.com/orqella/orqella-system/releases/tag/v0.3.11",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-system",
+                "ref": "v0.3.11",
+                "commit": "3ec0e60925260c2b17712017b9a26afd0b4d2c97"
+              },
+              "tree_sha256": "05e1ee1c92bdc9263f9ed3d6e1402306027bd7b97f35783e31f0e1d622db26c2",
+              "platforms": [
+                "linux-aarch64",
+                "linux-x86_64",
+                "macos-aarch64",
+                "macos-x86_64",
+                "windows-aarch64",
+                "windows-x86_64"
+              ],
+              "backend": {
+                "kind": "sidecar",
+                "compiled": false,
+                "platforms": [
+                  "linux-aarch64",
+                  "linux-x86_64",
+                  "macos-aarch64",
+                  "macos-x86_64",
+                  "windows-aarch64",
+                  "windows-x86_64"
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.3.10",
           "api_version": "1",
@@ -1596,6 +1796,43 @@
         "storage"
       ],
       "versions": [
+        {
+          "version": "0.3.10",
+          "api_version": "1",
+          "released_at": "2026-12-24",
+          "notes_url": "https://github.com/orqella/orqella-terminal/releases/tag/v0.3.10",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-terminal",
+                "ref": "v0.3.10",
+                "commit": "d234653f9f0327b0904f6111f2413659582be08d"
+              },
+              "tree_sha256": "a4225586570b10af77b6ed9af8f4957fe22992e0fbd4e7b1be0beebcf6da4e5a",
+              "platforms": [
+                "linux-aarch64",
+                "linux-x86_64",
+                "macos-aarch64",
+                "macos-x86_64",
+                "windows-aarch64",
+                "windows-x86_64"
+              ],
+              "backend": {
+                "kind": "sidecar",
+                "compiled": false,
+                "platforms": [
+                  "linux-aarch64",
+                  "linux-x86_64",
+                  "macos-aarch64",
+                  "macos-x86_64",
+                  "windows-aarch64",
+                  "windows-x86_64"
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.3.9",
           "api_version": "1",
@@ -1843,6 +2080,23 @@
       ],
       "versions": [
         {
+          "version": "0.2.2",
+          "api_version": "1",
+          "released_at": "2026-12-24",
+          "notes_url": "https://github.com/orqella/orqella-vm-lab/releases/tag/v0.2.2",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-vm-lab",
+                "ref": "v0.2.2",
+                "commit": "b0f6aa1598da64ef00fd48d72de011ff249ef7f9"
+              },
+              "tree_sha256": "db2df2ef450ab30affd98222984804c839759aafe4557a25fcebdaad8ff6a187"
+            }
+          ]
+        },
+        {
           "version": "0.2.1",
           "api_version": "1",
           "released_at": "2026-12-19",
@@ -1936,6 +2190,23 @@
       ],
       "versions": [
         {
+          "version": "0.1.9",
+          "api_version": "1",
+          "released_at": "2026-12-24",
+          "notes_url": "https://github.com/orqella/orqella-voice-assistant/releases/tag/v0.1.9",
+          "distributions": [
+            {
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-voice-assistant",
+                "ref": "v0.1.9",
+                "commit": "8d9e03b745db847c31b6188e817ff96d95688ba1"
+              },
+              "tree_sha256": "791ab8ad948fbf57001dbcf49786c50178c39032fd24db3443e6c339cf7ae38c"
+            }
+          ]
+        },
+        {
           "version": "0.1.8",
           "api_version": "1",
           "released_at": "2026-12-19",
@@ -2008,7 +2279,7 @@
     {
       "id": "workspace-picker",
       "name": "Workspace picker",
-      "description": "See and switch the open workspaces on the selected machine.",
+      "description": "See and switch open workspaces on the selected machine.",
       "category": "Desktop",
       "tags": [
         "workspaces",
@@ -2026,6 +2297,43 @@
         "backend"
       ],
       "versions": [
+        {
+          "version": "0.2.7",
+          "api_version": "1",
+          "released_at": "2026-12-24",
+          "notes_url": "https://github.com/orqella/orqella-workspace-picker/releases/tag/v0.2.7",
+          "distributions": [
+            {
+              "platforms": [
+                "linux-x86_64",
+                "linux-aarch64",
+                "macos-x86_64",
+                "macos-aarch64",
+                "windows-x86_64",
+                "windows-aarch64"
+              ],
+              "source": {
+                "type": "git",
+                "url": "https://github.com/orqella/orqella-workspace-picker",
+                "ref": "v0.2.7",
+                "commit": "eade397cc687aa3ae49c50e492a03192c0f7bbd0"
+              },
+              "tree_sha256": "9cbe43537191512422e9a9cb529aa9b4e5df8b467a2d797314f54881089f2041",
+              "backend": {
+                "kind": "sidecar",
+                "compiled": true,
+                "platforms": [
+                  "linux-x86_64",
+                  "linux-aarch64",
+                  "macos-x86_64",
+                  "macos-aarch64",
+                  "windows-x86_64",
+                  "windows-aarch64"
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.2.6",
           "api_version": "1",

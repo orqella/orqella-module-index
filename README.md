@@ -1,8 +1,8 @@
 # Orqella module index
 
-A small, curated index of installable Orqella modules. The daemon reads this
-file to offer one-click installation in **Settings → General → Install module**
-without asking the user for a repository URL, branch, or release asset.
+A small, curated index of installable Orqella modules. Choose **Home → Add app**
+and check the destination computer, source and requested permissions before
+installing. Older dashboards use **Settings → General → Install module**.
 
 The index is a single static JSON file:
 
@@ -36,7 +36,7 @@ Every distribution pins the exact module contents:
 
 The index does not replace permission review. Sensitive module permissions
 (`backend`, `agent`, `media.record`, `app.open`, and proxy mounts) still require
-explicit approval in **Settings → Modules**.
+explicit approval in **Settings → Apps** (formerly **Modules**).
 
 ## File format
 
